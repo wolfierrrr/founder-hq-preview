@@ -1,7 +1,7 @@
-﻿# Founder HQ — Live Preview
+﻿# Founder HQ — Live App
 
-Live browser build of Founder HQ. It includes the stocked synthetic demo workspace and optional real shared cloud mode (Supabase URL + public client key entered at runtime; per-tab session, no service keys).
+Real browser build of Founder HQ connected to the WOLFIER BASE Supabase project (public client key only, RLS enforced). Sign in with an invited founder account, or open the stocked synthetic demo workspace.
 
 - Live app: https://wolfierrrr.github.io/founder-hq-preview/
 - Source repository (private): https://github.com/wolfierrrr/founder-hq
-- No real business data, credentials or secrets are included in this repository.
+- No service-role keys, passwords or private source are stored in this repository.
